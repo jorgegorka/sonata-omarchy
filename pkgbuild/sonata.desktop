@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Sonata
+Comment=Send a request to your agents and keep it on the board
+Comment[da]=Send en anmodning til dine agenter, og behold den på tavlen
+Comment[de]=Schick eine Anfrage an deine Agenten und behalte sie auf der Tafel
+Comment[es]=Envía una petición a tus agentes y consérvala en el tablero
+Comment[fr]=Envoie une demande à tes agents et garde-la sur le tableau
+Exec=sonata %f
+Icon=sonata
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=sonata
